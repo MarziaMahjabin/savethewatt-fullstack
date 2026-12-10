@@ -1,0 +1,175 @@
+Validated 7 December 2026 (Asia/Kuala_Lumpur).
+45 original backend + 47 enhancement + 35 exact-brief coursework + 22 HTTP fullstack + 11 actual main-class console checks = 160 checks passed locally.
+React production build passed. Java 17 language/API compatibility is additionally checked by the full-JDK GitHub CI runner; the local trimmed JDK cannot run --release 17.
+Browser/mobile flows run in GitHub CI; local Chromium is unavailable.
+AI transport was tested against an isolated localhost HTTP fixture. No live paid provider calls or real keys were used.
+Actual main-class launches were tested. Manual NetBeans/IDE GUI operation and team registration/submission are not claimed.
+
+PASS: Regular appliance override and quantity
+PASS: Cooling appliance override and duty cycle
+PASS: Polymorphic array total
+PASS: 30-day consumption estimate
+PASS: Monthly flat-rate cost
+PASS: Highest consumer
+PASS: Room breakdown
+PASS: Cooling savings estimate
+PASS: Near-budget threshold
+PASS: Over-budget warning
+PASS: InvalidInputException thrown
+PASS: Room deletion with appliances rejected
+PASS: Meter prediction separated from appliance estimate
+PASS: InvalidMeterReadingException thrown
+PASS: All arrays reloaded from TXT
+PASS: Subclass restored from TXT
+PASS: Settings reloaded
+PASS: Readable TXT data generated
+PASS: JSON array parsing
+PASS: JSON escaping and round-trip
+PASS: Google Weather response fixture
+PASS: OpenAI Responses API fixture
+PASS: OpenAI payload filters history roles, limits tokens and disables response storage
+PASS: Incomplete OpenAI response rejected
+PASS: HTTP health endpoint
+PASS: HTTP dashboard calculation
+PASS: HTTP rooms list
+PASS: Room update endpoint
+PASS: Appliance CRUD create and list
+PASS: Appliance update endpoint
+PASS: Appliance get endpoint
+PASS: Delete and custom not-found response
+PASS: Custom invalid input caught at HTTP boundary
+PASS: Custom meter error caught at HTTP boundary
+PASS: Meter history endpoint
+PASS: Savings API
+PASS: Report history
+PASS: Weather unavailable clearly labelled
+AIServiceException: AI key is missing in config.txt.
+PASS: AI offline fallback
+PASS: Settings API
+PASS: Settings persisted and manual onboarding mode
+PASS: React CORS
+PASS: Malformed JSON rejected
+PASS: Array capacity exception caught at HTTP boundary
+PASS: Server changes survive restart
+ALL 45 CHECKS PASSED.
+PASS: Device registration builds today's estimate without logging (8.0)
+PASS: Dec 5 history retained (8.0)
+PASS: Dec 6 continues from the saved runtime (8.0)
+PASS: No invented consumption before tracking began
+PASS: Logged device total replaces scheduled estimate without double counting (2.0)
+PASS: Fridge normalizes to 24/7 even if the form sends shorter hours
+PASS: Fridge compressor duty cycle preserved independently of 24-hour power (36.0)
+PASS: Protected device has no runtime savings recommendation (0.0)
+PASS: Simulator rejects fridge reduction at HTTP boundary
+PASS: Legacy savings API also protects fridge
+PASS: Weekly schedules and holiday exceptions reject protected downtime
+PASS: Advice refuses shorter fridge usage
+PASS: Chat does not offer to log a partial fridge day
+PASS: User-marked essential devices receive identical protection
+PASS: Once-weekly washer forecast uses four Sundays in next 30 days (2.0)
+PASS: Cooking five days a week excludes weekends (7.7)
+PASS: Vacation zero applies on each requested date (0.0)
+PASS: Fridge remains powered during vacation (1.2)
+PASS: Routine resumes automatically after vacation (8.0)
+PASS: Weekly edits preserve earlier daily history (8.0)
+PASS: Weekly edits preserve earlier logged history (2.0)
+PASS: Confirmed check-in dismisses reminder
+PASS: Reminder becomes due after seven Malaysian calendar days
+PASS: Weekly check-in opens editable schedules in Watt AI
+PASS: Chat proposes explicit weekly routines without paid API
+PASS: Chat parses dated absence without changing recurring routine
+PASS: Unspecified weekly days open review instead of guessing
+PASS: Provider-independent prompt supplied in Watt AI
+PASS: Pasted AI JSON previews without silently adding devices
+PASS: Review confirmation imports registered device and weekly routine
+PASS: Repeated import cannot duplicate devices
+PASS: Unknown photo wattage stays unknown until user review
+PASS: Invalid batch rejected without adding its valid first item
+PASS: Unsupported external AI response schema rejected
+PASS: Native API and React use the same schedule forecast (178.84)
+PASS: CSV includes weekly hours and always-on flag
+PASS: Device schedules and date exceptions survive a TXT reload
+PASS: 24/7 flag and cooling duty cycle survive restart
+PASS: Dated schedule snapshots survive restart (8.0)
+PASS: Saved vacation zero survives restart (0.0)
+PASS: Weekly review timestamp persisted
+PASS: Deleting a device retains its historical estimate (8.0)
+PASS: Deleted device stops future estimates (0.0)
+PASS: Deleted device IDs are not reused across historical schedules
+PASS: Legacy inventory migrates from first known log and fills following days (0.5)
+PASS: Migration retains old logs and requests initial weekly review
+PASS: Migrated schedule saved as readable TXT
+ALL 47 ENHANCEMENT CHECKS PASSED.
+PASS: Missing config.txt throws AIServiceException
+PASS: Empty AI key throws AIServiceException
+PASS: HttpURLConnection reads multi-part Unicode and escaped AI text
+PASS: AI key is read from config.txt and sent in the authorization header
+PASS: String-built JSON preserves the exact prompt and configured model
+PASS: AI request disables provider response storage
+PASS: String-only reply parser decodes Unicode and escaped delimiters
+PASS: Malformed or incomplete AI response uses required exception
+PASS: Malformed or incomplete AI response uses required exception
+PASS: Malformed or incomplete AI response uses required exception
+PASS: Malformed or incomplete AI response uses required exception
+PASS: Provider HTTP error throws AIServiceException
+PASS: Provider redirect throws AIServiceException
+PASS: AI authorization is never forwarded to a redirect target
+PASS: Invalid model in config.txt fails safely
+PASS: Invalid configuration does not send an AI request
+PASS: Malformed config.txt throws AIServiceException
+PASS: Useful AI output reaches the application through AIHelper.ask
+PASS: Exact displayed AI answer is saved in ai_log.txt
+PASS: AI reply log contains no configured API key
+AIServiceException: AI provider returned HTTP 503.
+PASS: Caught AIServiceException displays a clear useful fallback
+PASS: Fallback and photo prompt replies are logged as well
+PASS: Generated report is archived as a TXT file by Java
+PASS: New reports preserve earlier archived files
+PASS: AI log is reloaded after application restart
+PASS: AI history reload uses a bounded chronological plain array
+PASS: Disconnected provider uses AIServiceException without crashing
+AIServiceException: AI key is missing in config.txt.
+PASS: Scanner menu recovers from non-numeric and unknown choices
+PASS: Scanner menu adds and lists a real device using shared Java services
+PASS: Console weekly routine and usage are stored using arrays and TXT
+PASS: Console shows the two-dimensional weekly table and Java forecast
+PASS: Console keeps working through AI fallback and saves a report
+PASS: Invalid dates and normal exit do not crash the console
+PASS: Console devices, usage and assistant replies survive a restart
+PASS: EOF during an operation exits safely without a partly saved device
+ALL 35 COURSEWORK CHECKS PASSED.
+PASS: Java serves built React HTML
+PASS: New household starts empty
+PASS: Onboarding settings persisted
+PASS: Appliance estimate matches screenshot inputs
+PASS: Device categories and room totals from Java
+PASS: Budget and savings computed by Java
+PASS: Scheduled estimates start today without invented manual logs
+PASS: Chat parses three appliance durations for confirmation
+PASS: Parsing never saves before confirmation
+PASS: Java confirms actual usage using registered wattage
+PASS: Charts use logged device totals instead of double counting schedules
+PASS: Invalid daily usage rejected without changing data
+PASS: Simulator savings calculated in Java
+PASS: Simulation does not mutate baseline
+PASS: Report exports actual appliance and usage data
+PASS: Unavailable Google Weather labelled
+PASS: Rule-based assistant fallback labelled
+PASS: Ambiguous logging requires clarification
+PASS: Updated device recalculates prediction
+PASS: Deleted device removed, historical logs retained
+PASS: Settings, category, devices and logs survive Java restart
+PASS: Usage file is readable text
+ALL 22 FULLSTACK CHECKS PASSED.
+PASS: Main launches and exits the real Scanner console
+PASS: Malformed menu input recovers before a valid device is added
+PASS: Actual console stores a protected fridge with full-day power
+PASS: Blank config.txt uses required exception and fallback despite an environment key
+PASS: Both displayed assistant replies are saved to TXT
+PASS: Environment credential never reaches the request or AI log
+PASS: Actual main-class report is written by Java to a TXT archive
+PASS: A separate Java process reloads the saved appliance
+PASS: A separate Java process reloads prior assistant responses
+PASS: Empty input exits the actual console cleanly
+PASS: IDE and command-line users can inspect launch options
+ALL 11 MAIN-CLASS CONSOLE CHECKS PASSED.

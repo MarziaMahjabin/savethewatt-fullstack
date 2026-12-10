@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+backend/out
+backend/data
+.env*
+**/.env*
+
+**/config.txt
+**/ai_log.txt

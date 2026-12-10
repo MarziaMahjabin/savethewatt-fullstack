@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#EFF2EB"/>
+  <rect x="76" y="42" width="248" height="216" rx="18" fill="#FFFFFF" stroke="#DDE4E1" stroke-width="2"/>
+  <rect x="108" y="72" width="184" height="84" rx="10" fill="#EFF2EB" stroke="#DDE4E1" stroke-width="1.5"/>
+  <text x="200" y="122" text-anchor="middle" font-family="monospace" font-size="28" font-weight="700" fill="#61736D">0482.5 kWh</text>
+  <path d="M96 90V64H122M278 64H304V90M96 138V164H122M278 164H304V138" stroke="#61736D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130" y="182" width="140" height="44" rx="22" fill="#EFF2EB" stroke="#DDE4E1" stroke-width="1.5"/>
+  <circle cx="162" cy="204" r="11" fill="#DDE4E1"/>
+  <rect x="184" y="198" width="64" height="12" rx="6" fill="#DDE4E1"/>
+</svg>

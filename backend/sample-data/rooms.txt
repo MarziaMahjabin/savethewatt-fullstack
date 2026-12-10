@@ -1,0 +1,2 @@
+R001|Kitchen
+R002|Laundry

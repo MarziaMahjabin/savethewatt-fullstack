@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Editor and OS files
+.DS_Store
+*.local
+*.log
+
+# Java outputs and user data
+backend/out/
+backend/data/*.txt
+backend/.env
+
+# Local evaluator credentials and household reports
+config.txt
+backend/data/
+data/

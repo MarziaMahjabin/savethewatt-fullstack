@@ -1,0 +1,67 @@
+/* SaveTheWatt Design System Tokens (Extracted from Google Stitch Design) */
+
+:root {
+  /* Core Brand Palette */
+  --color-deep-pine: #102E2A;
+  --color-electric-lime: #C8F36B;
+  --color-soft-ivory: #F5F7F0;
+  --color-muted-sage: #61736D;
+  --color-solar-amber: #F4AD49;
+
+  /* Semantic Surface & Content Colors */
+  --color-primary: #102E2A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #D7F8F1;
+  --color-on-primary-container: #01201C;
+
+  --color-accent: #C8F36B;
+  --color-on-accent: #102E2A;
+  --color-accent-container: #FAFFE5;
+  --color-on-accent-container: #253500;
+
+  --color-surface: #F5F7F0;
+  --color-on-surface: #102E2A;
+  --color-surface-card: #FFFFFF;
+  --color-surface-subtle: #EFF2EB;
+  --color-on-surface-subtle: #414847;
+  --color-on-surface-muted: #59605E;
+
+  --color-outline: #DDE4E1;
+  --color-outline-variant: #EBF2F0;
+
+  --color-warning: #F4AD49;
+  --color-on-warning: #2A1800;
+  --color-warning-container: #FFEEDD;
+  --color-on-warning-container: #462A00;
+
+  --color-success: #2F4C47;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D7F8F1;
+  --color-on-success-container: #01201C;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  /* Typography */
+  --font-headline: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-default: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(16, 46, 42, 0.05);
+  --shadow-lg: 0 12px 28px rgba(16, 46, 42, 0.14);
+  --shadow-xl: 0 20px 40px rgba(16, 46, 42, 0.18);
+
+  /* Transitions */
+  --transition-fast: 120ms ease-out;
+  --transition-surface: 220ms cubic-bezier(0.2, 0, 0, 1);
+}

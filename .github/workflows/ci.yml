@@ -1,0 +1,36 @@
+name: Fullstack checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Java 17 source and API compatibility
+        run: |
+          mkdir -p "$RUNNER_TEMP/savethewatt-java17"
+          find backend/src -name '*.java' > "$RUNNER_TEMP/savethewatt-java17-sources.txt"
+          javac --release 17 -encoding UTF-8 -d "$RUNNER_TEMP/savethewatt-java17" @"$RUNNER_TEMP/savethewatt-java17-sources.txt"
+      - run: npm ci
+      - run: bash backend/test.sh
+      - run: npm run build
+      - run: node tests/fullstack.mjs
+      - run: python tests/console_flow.py
+      - run: pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser_smoke.py

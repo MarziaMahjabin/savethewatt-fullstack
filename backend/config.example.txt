@@ -1,0 +1,6 @@
+# Copy this file to config.txt in the same directory. Never commit the real key.
+# Plain KEY=value syntax. No shell quotes or export statements.
+OPENAI_API_KEY=YOUR_OPENAI_KEY
+OPENAI_MODEL=gpt-6-luna
+# Optional; enable the Google Weather API before entering its key.
+GOOGLE_WEATHER_API_KEY=

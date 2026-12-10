@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SaveTheWatt - Scanner console",
+      "request": "launch",
+      "mainClass": "savethewatt.Main",
+      "args": ["--console"],
+      "cwd": "${workspaceFolder}/backend",
+      "console": "integratedTerminal",
+      "env": {
+        "CONFIG_FILE": "${workspaceFolder}/backend/config.txt",
+        "DATA_DIR": "${workspaceFolder}/backend/data"
+      }
+    },
+    {
+      "type": "java",
+      "name": "SaveTheWatt - Web backend",
+      "request": "launch",
+      "mainClass": "savethewatt.Main",
+      "args": ["--web"],
+      "cwd": "${workspaceFolder}/backend",
+      "console": "integratedTerminal",
+      "env": {
+        "CONFIG_FILE": "${workspaceFolder}/backend/config.txt",
+        "DATA_DIR": "${workspaceFolder}/backend/data",
+        "HOST": "127.0.0.1",
+        "PORT": "8080"
+      }
+    }
+  ]
+}
